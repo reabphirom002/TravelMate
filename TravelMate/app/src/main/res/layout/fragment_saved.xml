@@ -20,7 +20,6 @@
         app:layout_constraintTop_toTopOf="parent"
         android:layout_marginTop="16dp"/>
 
-    <!-- RecyclerView (កន្លែងបង្ហាញ List) -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvSaved"
         android:layout_width="match_parent"
