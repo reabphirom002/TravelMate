@@ -104,4 +104,4 @@ GitHub: [@reabphirom002](https://github.com/reabphirom002)
 
 ---
 
-© 2026 Reab Phirom. All Rights Reserved.
+© 2026 TravelMate. All Rights Reserved.
