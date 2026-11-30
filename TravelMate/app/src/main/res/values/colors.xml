@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ១. ពណ៌ស្តង់ដារ -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ២. ពណ៌ផ្ទៃខាងក្រោយ (Backgrounds) -->
+    <color name="bg_dark">#0F172A</color>
+    <color name="bg_lighter">#1E293B</color>
+    <color name="input_bg">#334155</color>
+
+    <!-- ៣. ពណ៌សំខាន់របស់ App (Branding) -->
+    <color name="primary">#0064D2</color>       <!-- ខៀវសមុទ្រ -->
+    <color name="text_hint">#94A3B8</color>
+    <color name="green">#00E676</color>
+    <color name="red">#FF5252</color>
+    <color name="yellow">#FFD700</color>
+
+    <!-- ៤. ពណ៌សម្រាប់ធ្វើ Gradient (Color Set ថ្មីដើម្បីស៊ីគ្នា) -->
+    <color name="gradient_start">#6366F1</color> <!-- ពណ៌ស្វាយ -->
+    <color name="gradient_end">#0EA5E9</color>   <!-- ពណ៌ផ្ទៃមេឃ -->
+
+    <!-- ៥. ពណ៌សម្រាប់ Home Screen -->
+ >
+
+    <!-- 👉 ពណ៌ដែលបាត់ (Added Here) -->
+    <color name="gray_text">#828282</color>
+
+    <color name="bg_app">#F9F9F9</color>
+</resources>

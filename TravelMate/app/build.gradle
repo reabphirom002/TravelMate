@@ -1,0 +1,59 @@
+plugins {
+    id 'com.android.application'
+    id 'com.google.dagger.hilt.android'
+}
+
+android {
+    namespace 'com.example.travelmate'
+    compileSdk 33 // 👉 យើងប្រើ SDK 33
+
+    defaultConfig {
+        applicationId "com.example.travelmate"
+        minSdk 26 // 👉 ដាក់ 26 ដើម្បីកុំឱ្យ Error រឿង Icon
+        targetSdk 33
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+dependencies {
+    // 👉 1. UI Libraries (ប្រើ Version នេះធានាថាដើរ!)
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.9.0' // ⚠️ សំខាន់! ហាមប្រើ 1.10.0+
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    // 👉 2. Hilt (DI)
+    implementation "com.google.dagger:hilt-android:2.44"
+    annotationProcessor "com.google.dagger:hilt-compiler:2.44"
+
+    // 👉 3. Retrofit (API)
+    implementation 'com.squareup.retrofit2:retrofit:2.9.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.9.0'
+
+    // 👉 4. Room Database (បន្ថយមក 2.5.2 - ធានាថាដើរ!)
+    implementation "androidx.room:room-runtime:2.5.2" // ⚠️ សំខាន់! ហាមប្រើ 2.6.0+
+    annotationProcessor "androidx.room:room-compiler:2.5.2"
+
+    // 👉 5. Glide (Image Loading)
+    implementation 'com.github.bumptech.glide:glide:4.15.1'
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.15.1'
+
+    // 👉 6. Circle Image
+    implementation 'de.hdodenhof:circleimageview:3.1.0'
+}
